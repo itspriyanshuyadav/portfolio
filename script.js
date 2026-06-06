@@ -6,7 +6,7 @@
   if (!canvas) return;
   const ctx = canvas.getContext('2d');
 
-  const colors = ['#c0392b', '#e67e22', '#8e44ad', '#7f8c8d', '#95a5a6', '#bdc3c7'];
+  const colors = ['#d0d0d0', '#e0e0e0', '#e8e8e8', '#f0f0f0'];
   const PARTICLE_COUNT = 70;
   let particles = [];
 
@@ -22,12 +22,12 @@
     return {
       x: Math.random() * w,
       y: Math.random() * h,
-      len: 14 + Math.random() * 22,
-      angle: (Math.PI / 6) + Math.random() * (Math.PI / 6),   // ~30°–60°
-      speed: 0.15 + Math.random() * 0.35,
-      opacity: 0.05 + Math.random() * 0.10,
+      len: 12 + Math.random() * 16,
+      angle: Math.PI / 2, // Straight down (90 degrees)
+      speed: 1.0 + Math.random() * 1.5,
+      opacity: 0.10 + Math.random() * 0.15,
       color: colors[Math.floor(Math.random() * colors.length)],
-      width: 1.5 + Math.random() * 1.5,
+      width: 1.0 + Math.random() * 1.0,
     };
   }
 
@@ -72,59 +72,6 @@
   window.addEventListener('resize', resize);
   init();
   draw();
-})();
-
-
-/* ═══════════════════════════════════════════
-   Reaction Time Game
-   ═══════════════════════════════════════════ */
-(function initReactionGame() {
-  const btn = document.getElementById('reaction-btn');
-  const result = document.getElementById('reaction-result');
-  if (!btn || !result) return;
-
-  let state = 'idle';        // idle | waiting | ready
-  let timeoutId = null;
-  let startTime = 0;
-
-  function classify(ms) {
-    if (ms < 200) return 'insane';
-    if (ms < 250) return 'sharp';
-    if (ms < 300) return 'quick';
-    if (ms < 400) return 'decent';
-    return 'slow';
-  }
-
-  btn.addEventListener('click', () => {
-    if (state === 'idle') {
-      // Start waiting
-      state = 'waiting';
-      btn.textContent = 'Wait...';
-      btn.className = 'reaction-btn waiting';
-      result.innerHTML = '';
-      const delay = 1500 + Math.random() * 2500;
-      timeoutId = setTimeout(() => {
-        state = 'ready';
-        btn.textContent = 'NOW!';
-        btn.className = 'reaction-btn ready';
-        startTime = performance.now();
-      }, delay);
-    } else if (state === 'waiting') {
-      // Too early
-      clearTimeout(timeoutId);
-      state = 'idle';
-      btn.textContent = 'Start — F1 test';
-      btn.className = 'reaction-btn';
-      result.innerHTML = 'Too early — try again';
-    } else if (state === 'ready') {
-      // Clicked!
-      const ms = Math.round(performance.now() - startTime);
-      state = 'idle';
-      btn.textContent = 'Start — F1 test';
-      btn.className = 'reaction-btn';
-      result.innerHTML = `<span>${ms}ms</span> — ${classify(ms)}`;
-    }
-  });
 })();
 
 
