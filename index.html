@@ -1,301 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Priyanshu Yadav — AI/ML Developer</title>
-  <meta name="description"
-    content="Priyanshu Yadav — AI/ML Developer, CSE Student, and Hackathon Finalist. Building ML systems, web apps, and real-world solutions.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Priyanshu Yadav — AI/ML Developer</title>
+<meta name="description" content="Priyanshu Yadav — AI/ML Developer, CSE student and hackathon finalist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060607;--fg:#f1efe8;--mut:#8b8d96;--line:rgba(255,255,255,.14);--a:#c6ff3d;--ab:#060607;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root{--bg:#efeee8;--fg:#0b0b0d;--mut:#5a5c64;--line:rgba(0,0,0,.16);--a:#3a22e6;--ab:#fff;color-scheme:light}}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.6 'Space Grotesk',system-ui,sans-serif;overflow-x:hidden;transition:background .6s,color .6s}
+body.inv{background:var(--a);color:var(--ab)}
+body.inv .mono{color:inherit}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--a);color:var(--ab)}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.mono{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.d{font-family:'Anton',Impact,sans-serif;text-transform:uppercase;line-height:.9;font-weight:400;letter-spacing:-.005em}
+.sf{font-family:'Instrument Serif',Georgia,serif;font-style:italic;text-transform:none;color:var(--a);letter-spacing:0}
+.wrap{padding:0 clamp(20px,5vw,72px)}
+section{position:relative;z-index:1}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.ld{position:fixed;inset:0;z-index:100;background:var(--a);color:var(--ab);display:flex;align-items:flex-end;justify-content:space-between;padding:24px clamp(20px,5vw,72px);font-size:clamp(90px,24vw,320px);animation:ldo .5s 4s forwards}
+@keyframes ldo{to{transform:translateY(-100%)}}
+.ld p{font-size:14px;max-width:18ch;line-height:1.2;margin-bottom:1.2vw}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:flex-end;align-items:center;padding:calc(18px + env(safe-area-inset-top,0px)) clamp(20px,5vw,72px) 18px;mix-blend-mode:difference;color:#fff}
+nav a{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;margin-left:22px}
+nav .lg{font:400 26px 'Anton';margin:0}
+nav .hide{display:none}
+@media(min-width:760px){nav .hide{display:inline}}
+#cur{position:fixed;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border:1px solid #fff;border-radius:50%;z-index:90;pointer-events:none;mix-blend-mode:difference;background:#fff;transform:scale(.25);transition:transform .25s;display:none}
+@media(pointer:fine){#cur{display:block}}
+#cur.h{transform:scale(1.6)}
+#hero{height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:5vh;overflow:hidden}
+.nm{font-size:clamp(64px,20.5vw,360px);margin-left:-.02em}
+.nm .ln{display:block;overflow:hidden;padding-top:.04em}
+.nm .c{display:inline-block}
+.meta{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:22px;align-items:flex-end}
+.meta p:first-child{font-size:clamp(18px,2.2vw,26px);max-width:28ch;line-height:1.25}
+.tick{overflow:hidden;padding:26px 0;border-block:1px solid var(--line);background:var(--bg);white-space:nowrap}
+.tick div{display:inline-flex;gap:36px;font-size:clamp(46px,9vw,130px);will-change:transform}
+.tick span:nth-child(even){color:transparent;-webkit-text-stroke:1px var(--fg)}
+.st{padding:22vh 0;background:var(--bg)}
+.st p{font-size:clamp(28px,5.4vw,84px);line-height:1.08;letter-spacing:-.03em;max-width:20ch;font-weight:500}
+.st p span{display:inline-block;margin-right:.22em}
+#work{background:var(--bg);overflow:hidden}
+.pin{display:block}
+.trk{display:flex;flex-direction:column;gap:20px;padding:12vh 0}
+.pn{padding:0 clamp(20px,5vw,72px)}
+.intro h2{font-size:clamp(60px,13vw,200px)}
+.cd{border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3vw,44px);display:flex;flex-direction:column;gap:18px;background:color-mix(in srgb,var(--fg) 4%,var(--bg));position:relative;overflow:hidden}
+.cd .no{position:absolute;right:20px;top:-10px;font-size:clamp(100px,16vw,240px);color:transparent;-webkit-text-stroke:1px var(--line);line-height:1;pointer-events:none}
+.cd h3{font-size:clamp(46px,6.4vw,100px)}
+.cd p.ds{color:var(--mut);font-size:15.5px;max-width:56ch}
+.bd{align-self:flex-start;background:var(--a);color:var(--ab);border-radius:99px;padding:3px 12px;font:500 12px 'JetBrains Mono',monospace}
+.mt{display:flex;flex-wrap:wrap;gap:10px}
+.mt div{border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:12px;color:var(--mut);line-height:1.2}
+.mt b{display:block;font:400 28px 'Anton';color:var(--fg);letter-spacing:.01em}
+.tg{display:flex;flex-wrap:wrap;gap:6px}
+.tg span{font:11.5px 'JetBrains Mono',monospace;padding:3px 9px;border:1px solid var(--line);border-radius:7px;color:var(--mut)}
+.lk{display:flex;gap:18px;font-size:14px}
+.lk a{border-bottom:1px solid var(--a);padding-bottom:1px}
+.prog{display:none}
+@media(min-width:900px){
+.pin{height:100vh;display:flex;align-items:center}
+.trk{flex-direction:row;gap:28px;padding:0 5vw;align-items:center;will-change:transform}
+.pn.intro{flex:0 0 52vw}
+.cd{flex:0 0 min(46vw,700px);min-height:68vh;justify-content:space-between}
+.prog{display:block;position:absolute;left:5vw;right:5vw;bottom:5vh;height:2px;background:var(--line)}
+.prog i{display:block;height:100%;background:var(--a);transform:scaleX(0);transform-origin:0}}
+#proof{padding:16vh 0;background:var(--bg)}
+.pr{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 30px;border-top:1px solid var(--line);padding:2vh 0}
+.pr .d{font-size:clamp(90px,24vw,380px)}
+.pr .mono{max-width:26ch;text-align:right}
+#code{padding:16vh 0;background:var(--bg)}
+#code h2{font-size:clamp(46px,9vw,150px);margin-bottom:32px}
+.cb{border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--fg) 4%,var(--bg));overflow:hidden;max-width:880px}
+.cb .h{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.cb .h i{width:11px;height:11px;border-radius:50%;background:var(--line)}
+.cb pre{padding:22px;font:13.5px/1.7 'JetBrains Mono',monospace;min-height:300px;overflow-x:auto;color:var(--a)}
+#stack{padding:14vh 0;background:var(--bg);overflow:hidden}
+.rw{white-space:nowrap;font-size:clamp(70px,15vw,230px);width:max-content;will-change:transform}
+.rw span:nth-child(even){color:transparent;-webkit-text-stroke:1px var(--fg)}
+.rw em{font:normal 400 .35em 'Instrument Serif';font-style:italic;color:var(--a);margin:0 .5em}
+#contact{padding:20vh 0 4vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between}
+#contact h2{font-size:clamp(54px,12.5vw,220px)}
+#contact h2 .sf{color:inherit}
+.em{font:400 clamp(26px,7vw,120px)/1 'Anton';text-transform:uppercase;display:inline-block;overflow-wrap:anywhere;margin:5vh 0;border-bottom:3px solid currentColor}
+.bt{display:inline-flex;padding:12px 22px;border:1px solid currentColor;border-radius:99px;font-size:14px;margin:0 10px 10px 0;transition:background .3s,color .3s}
+.bt:hover{background:var(--fg);color:var(--bg)}
+body.inv .bt:hover{background:var(--ab);color:var(--a)}
+.dm{padding:16vh 0 12vh;background:var(--bg)}
+.dm h2{font-size:clamp(46px,9vw,150px);margin:3vh 0 5vh}
+#dm{display:block;width:calc(100% - 2*clamp(20px,5vw,72px));margin:0 auto;height:clamp(300px,46vw,540px);border:1px solid var(--line);border-radius:24px;background:color-mix(in srgb,var(--fg) 3%,var(--bg));cursor:crosshair;touch-action:pan-y}
+.dmr{display:flex;flex-wrap:wrap;gap:20px 48px;margin-top:28px;align-items:flex-end}
+.dmr div{display:flex;flex-direction:column;gap:4px}
+.dmr b{font:400 clamp(34px,5vw,64px)/1 'Anton';letter-spacing:.01em;min-width:3.4ch}
+.dmr .cp{margin-left:auto;max-width:34ch;text-align:right}
+@media(prefers-reduced-motion:reduce){.ld{display:none}}
+</style>
 </head>
-
 <body>
+<canvas id="gl"></canvas><div id="cur"></div>
+<div class="ld d" id="ld"><span id="cn">0</span><p class="mono" style="color:inherit">Loading portfolio — Priyanshu Yadav</p></div>
 
-  <!-- ─── Nav ─────────────────────────────── -->
-  <nav class="nav" id="nav">
-    <a href="#" class="nav-logo">Priyanshu Yadav</a>
-    <a href="Priyanshu_Yadav_Resume.pdf" download class="nav-resume" id="resume-btn">
-      Resume <span style="font-size:15px">↘</span>
-    </a>
-  </nav>
+<nav><a href="Priyanshu_Yadav_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></nav>
 
-  <!-- ─── Hero ────────────────────────────── -->
-  <section class="hero" id="hero">
-    <canvas class="hero-canvas" id="hero-canvas"></canvas>
-    <div class="hero-content">
-      <p class="hero-eyebrow">AI/ML Developer · CSE Student · Hackathon Finalist</p>
-      <h1 class="hero-name">Priyanshu Yadav</h1>
-      <p class="hero-tagline">Building ML systems, web apps, and real-world solutions.</p>
+<section id="hero" class="wrap"><div id="top"></div>
+<p class="mono" style="margin-bottom:2vh">AI/ML Developer · CSE Student · Hackathon Finalist</p>
+<h1 class="nm d" aria-label="Priyanshu Yadav"><span class="ln" data-sp>Priyanshu</span><span class="ln" data-sp><span class="sf">Yadav</span></span></h1>
+<div class="meta"><p>Building ML systems, web apps, and real-world solutions.</p></div>
+</section>
 
-      <!-- Reaction Game -->
-      <div class="reaction-game" id="reaction-game">
-        <p class="reaction-label">Can you beat my reaction time?</p>
-        <a href="https://f1reflex.web.app" target="_blank" rel="noopener" class="reaction-btn" id="reaction-btn"
-          style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none;">Start — F1
-          test</a>
-        <p class="reaction-result" id="reaction-result"></p>
-      </div>
-    </div>
-  </section>
+<div class="tick d" aria-hidden="true"><div id="tk"><span>Machine Learning</span><span>RAG Systems</span><span>Full-Stack</span><span>Geospatial</span><span>Deployed</span></div></div>
 
-  <!-- ─── Projects ────────────────────────── -->
-  <section class="projects" id="projects">
-    <p class="section-label reveal">PROJECTS</p>
+<section class="st wrap"><p class="mono" style="margin-bottom:4vh">( 01 ) Philosophy</p><p id="sm">I build machine learning systems that leave the notebook. From the data layer to the deployed API, written, shipped and monitored by one person.</p></section>
 
-    <div class="project-list reveal">
-      <!-- 01 FinBud -->
-      <div class="project-row" id="project-finbud">
-        <div class="project-meta">
-          <span class="p-num">01</span>
-          <h3 class="p-name">FinBud</h3>
-          <span class="p-type">AI · RAG · Finance</span>
-          <span class="project-badge">3rd — NIT Delhi, National</span>
-          <div class="p-links">
-            <a href="https://github.com/itspriyanshuyadav/finbud4" target="_blank" rel="noopener">↗ GitHub</a>
-          </div>
-        </div>
-        <div class="project-content">
-          <p class="p-desc">
-            An AI-driven cross-border financial intelligence platform combining Retrieval-Augmented Generation with
-            real-time streaming. Built to process multilingual financial documents from 14 countries with near-instant
-            retrieval — eliminating the minutes-long indexing delay that made similar tools unusable in practice.
-          </p>
-          <div class="project-stats">
-            <div class="project-stat-item">
-              <span class="project-stat-num">90%</span>
-              <span class="project-stat-label">indexing time cut</span>
-            </div>
-            <div class="project-stat-item">
-              <span class="project-stat-num">&lt;200ms</span>
-              <span class="project-stat-label">document retrieval</span>
-            </div>
-            <div class="project-stat-item">
-              <span class="project-stat-num">1k+</span>
-              <span class="project-stat-label">files/week processed</span>
-            </div>
-            <div class="project-stat-item">
-              <span class="project-stat-num">14</span>
-              <span class="project-stat-label">countries supported</span>
-            </div>
-          </div>
-          <div class="tech-pills">
-            <span class="tech-pill">Python</span>
-            <span class="tech-pill">RAG</span>
-            <span class="tech-pill">Vector Search</span>
-            <span class="tech-pill">OCR</span>
-            <span class="tech-pill">Streaming</span>
-            <span class="tech-pill">Multilingual NLP</span>
-          </div>
-        </div>
-      </div>
+<section id="dms" class="dm"><div class="wrap"><p class="mono">( 02 ) Inside the model</p><h2 class="d">Signal in. <span class="sf">Intelligence</span> out.</h2></div>
+<canvas id="dm" aria-label="Dot-matrix animation of a neural network running a forward pass"></canvas>
+<div class="wrap dmr"><div><b id="d1">0000</b><span class="mono">Epoch</span></div><div><b id="d2">1.200</b><span class="mono">Loss</span></div><div><b id="d3">62.0%</b><span class="mono">Accuracy</span></div><div><b id="d4">0000</b><span class="mono">Inferences</span></div><p class="mono cp">Simulated training run · move your cursor · click to fire a forward pass</p></div></section>
 
-      <!-- 02 Nirbhaya (flipped) -->
-      <div class="project-row flipped" id="project-nirbhaya">
-        <div class="project-meta">
-          <span class="p-num">02</span>
-          <h3 class="p-name">Nirbhaya</h3>
-          <span class="p-type">Geospatial · Safety · Full-stack</span>
-          <div class="p-links">
-            <a href="https://github.com/itspriyanshuyadav/nirbhaya" target="_blank" rel="noopener">↗ GitHub</a>
-          </div>
-        </div>
-        <div class="project-content">
-          <p class="p-desc">
-            A community-powered safety intelligence platform that converts anonymous incident reports into real-time
-            risk heatmaps. Instead of reacting to emergencies, it helps users navigate proactively — visualising danger
-            zones by time of day before they travel. Built with a full geospatial pipeline: report ingestion, spatial
-            aggregation, risk scoring, and automated data expiry to keep safety data relevant.
-          </p>
-          <div class="project-stats">
-            <div class="project-stat-item">
-              <span class="project-stat-num">3</span>
-              <span class="project-stat-label">time-aware risk filters</span>
-            </div>
-            <div class="project-stat-item">
-              <span class="project-stat-num">SOS</span>
-              <span class="project-stat-label">emergency interface</span>
-            </div>
-            <div class="project-stat-item">
-              <span class="project-stat-num">OSM</span>
-              <span class="project-stat-label">open routing engine</span>
-            </div>
-          </div>
-          <div class="tech-pills">
-            <span class="tech-pill">Next.js</span>
-            <span class="tech-pill">TypeScript</span>
-            <span class="tech-pill">Supabase</span>
-            <span class="tech-pill">Leaflet</span>
-            <span class="tech-pill">OSRM</span>
-            <span class="tech-pill">Nominatim</span>
-            <span class="tech-pill">Tailwind</span>
-          </div>
-        </div>
-      </div>
+<section id="work"><div class="pin" id="pin"><div class="trk" id="trk">
+<div class="pn intro"><p class="mono" style="margin-bottom:2vh">( 03 ) Selected work</p><h2 class="d">Things I’ve <span class="sf">built</span> &amp; shipped →</h2></div>
 
-      <!-- 03 Pathfinder -->
-      <div class="project-row" id="project-pathfinder">
-        <div class="project-meta">
-          <span class="p-num">03</span>
-          <h3 class="p-name">Pathfinder</h3>
-          <span class="p-type">ML · Route Generation</span>
-          <div class="p-links">
-            <a href="https://github.com/itspriyanshuyadav/pathfinder" target="_blank" rel="noopener">↗ GitHub</a>
-            <a href="https://pathfinder-theta-sable.vercel.app/" target="_blank" rel="noopener">↗ Live demo</a>
-          </div>
-        </div>
-        <div class="project-content">
-          <p class="p-desc">
-            A machine learning system that generates optimal routes by learning from historical movement patterns,
-            terrain data, and real-time constraints. Rather than relying purely on graph-based shortest-path algorithms,
-            Pathfinder trains on past routing decisions to predict routes that reflect real human behaviour — accounting
-            for factors that A* and Dijkstra ignore.
-          </p>
-          <div class="tech-pills">
-            <span class="tech-pill">Python</span>
-            <span class="tech-pill">PyTorch</span>
-            <span class="tech-pill">Geospatial ML</span>
-            <span class="tech-pill">Graph Networks</span>
-            <span class="tech-pill">Route Prediction</span>
-          </div>
-        </div>
-      </div>
+<article class="cd pn" style="padding:clamp(22px,3vw,44px)"><span class="no d">01</span><div><p class="mono">AI · RAG · Finance</p><h3 class="d">FinBud</h3></div><span class="bd">🏆 3rd — NIT Delhi, National</span>
+<p class="ds">An AI-driven cross-border financial intelligence platform combining Retrieval-Augmented Generation with real-time streaming. It processes multilingual financial documents from 14 countries with near-instant retrieval, ending the minutes-long indexing delay that made similar tools unusable.</p>
+<div class="mt"><div><b>90%</b>indexing time cut</div><div><b>&lt;200ms</b>retrieval</div><div><b>1k+</b>files / week</div><div><b>14</b>countries</div></div>
+<div class="tg"><span>Python</span><span>RAG</span><span>Vector Search</span><span>OCR</span><span>Streaming</span><span>Multilingual NLP</span></div>
+<div class="lk"><a href="https://github.com/itspriyanshuyadav/finbud4" target="_blank" rel="noopener">GitHub ↗</a></div></article>
 
-      <!-- 04 F1 Reflex Game (flipped) -->
-      <div class="project-row flipped" id="project-f1-reflex">
-        <div class="project-meta">
-          <span class="p-num">04</span>
-          <h3 class="p-name">F1 Reflex Game</h3>
-          <span class="p-type">Web · Frontend · Interaction</span>
-          <div class="p-links">
-            <a href="https://f1reflex.web.app" target="_blank" rel="noopener">↗ Live demo</a>
-            <a href="#" target="_blank" rel="noopener">↗ GitHub</a>
-          </div>
-        </div>
-        <div class="project-content">
-          <p class="p-desc">
-            A Formula-1 inspired reaction tester that measures your response time to a race-start light sequence with
-            millisecond precision. Built entirely in vanilla JS using the Performance Timing API — no frameworks, no
-            libraries. Responsive across devices with instant feedback and scoring against real F1 driver benchmarks.
-          </p>
-          <div class="tech-pills">
-            <span class="tech-pill">HTML</span>
-            <span class="tech-pill">CSS</span>
-            <span class="tech-pill">JavaScript</span>
-            <span class="tech-pill">Performance API</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<article class="cd pn" style="padding:clamp(22px,3vw,44px)"><span class="no d">02</span><div><p class="mono">Geospatial · Safety · Full-stack</p><h3 class="d">Nirbhaya</h3></div>
+<p class="ds">A community-powered safety platform that turns anonymous incident reports into real-time risk heatmaps. Users see danger zones by time of day before they travel. A full geospatial pipeline: ingestion, spatial aggregation, risk scoring and automated data expiry.</p>
+<div class="mt"><div><b>3</b>time-aware filters</div><div><b>SOS</b>emergency interface</div><div><b>OSM</b>open routing</div></div>
+<div class="tg"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>Leaflet</span><span>OSRM</span><span>Nominatim</span><span>Tailwind</span></div>
+<div class="lk"><a href="https://github.com/itspriyanshuyadav/nirbhaya" target="_blank" rel="noopener">GitHub ↗</a></div></article>
 
-  <!-- ─── Section 1 — Recognition ─────────── -->
-  <section class="scroll-section" id="recognition">
-    <div class="scroll-text reveal">
-      <p class="small-label">Recognition</p>
-      <h2>Placed nationally.<br>Among 10,000+ builders.</h2>
-      <p>Not just building for portfolio — competing, shipping, and ranking against thousands of engineers across India.
-      </p>
-    </div>
-    <div class="scroll-visual reveal">
-      <div class="stat-rows">
-        <div class="stat-row">
-          <span class="stat-num">03</span>
-          <span class="stat-label">National rank, CodeSlayer 2025 NIT Delhi</span>
-        </div>
-        <div class="stat-row">
-          <span class="stat-num">10k+</span>
-          <span class="stat-label">Competitors in the hackathon</span>
-        </div>
-        <div class="stat-row">
-          <span class="stat-num">4</span>
-          <span class="stat-label">Live projects deployed</span>
-        </div>
-      </div>
-    </div>
-  </section>
+<article class="cd pn" style="padding:clamp(22px,3vw,44px)"><span class="no d">03</span><div><p class="mono">ML · Route Generation</p><h3 class="d">Pathfinder</h3></div>
+<p class="ds">A machine learning system that generates routes by learning from historical movement patterns, terrain and real-time constraints. Instead of pure shortest-path graphs, it trains on past routing decisions to predict routes that reflect real human behaviour, which A* and Dijkstra ignore.</p>
+<div class="tg"><span>Python</span><span>PyTorch</span><span>Geospatial ML</span><span>Graph Networks</span><span>Route Prediction</span></div>
+<div class="lk"><a href="https://github.com/itspriyanshuyadav/pathfinder" target="_blank" rel="noopener">GitHub ↗</a><a href="https://pathfinder-theta-sable.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a></div></article>
 
-  <!-- ─── Section 2 — Code (flipped) ─────── -->
-  <section class="scroll-section flipped" id="code">
-    <div class="scroll-text reveal">
-      <p class="small-label">Code</p>
-      <h2>From model to deployment.<br>No hand-offs.</h2>
-      <p>Full-stack ML pipelines — training, serving, and monitoring. Everything from the data layer to the API, written
-        and deployed by one person.</p>
-    </div>
-    <div class="scroll-visual reveal">
-      <div class="terminal">
-        <div class="terminal-bar">
-          <span class="terminal-dot red"></span>
-          <span class="terminal-dot yellow"></span>
-          <span class="terminal-dot green"></span>
-        </div>
-        <div class="terminal-code">
-          <code><span class="syn-kw">from</span> <span class="syn-cls">fastapi</span> <span class="syn-kw">import</span> <span class="syn-cls">FastAPI</span>, <span class="syn-cls">UploadFile</span>
-<span class="syn-kw">from</span> <span class="syn-cls">pipeline</span> <span class="syn-kw">import</span> <span class="syn-fn">embed_document</span>, <span class="syn-fn">query_rag</span>
+<article class="cd pn" style="padding:clamp(22px,3vw,44px)"><span class="no d">04</span><div><p class="mono">Web · Frontend · Interaction</p><h3 class="d">F1 Reflex</h3></div>
+<p class="ds">A Formula-1 inspired reaction tester that times your response to a race-start light sequence with millisecond precision. Vanilla JS on the Performance Timing API, no frameworks, no libraries. Think you’re faster than me? Try it.</p>
+<div class="tg"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Performance API</span></div>
+<div class="lk"><a href="https://f1reflex.web.app" target="_blank" rel="noopener">Play it live ↗</a></div></article>
+</div><div class="prog"><i id="pg"></i></div></div></section>
 
-<span class="syn-var">app</span> <span class="syn-op">=</span> <span class="syn-cls">FastAPI</span>()
+<section id="proof" class="wrap"><p class="mono" style="margin-bottom:4vh">( 04 ) Recognition — placed nationally among 10,000+ builders</p>
+<div class="pr"><span class="d">#<b data-n="3" style="font-weight:400">0</b></span><p class="mono">National rank · CodeSlayer 2025, NIT Delhi</p></div>
+<div class="pr"><span class="d"><b data-n="10" data-s="K+" style="font-weight:400">0</b></span><p class="mono">Competitors in the hackathon</p></div>
+<div class="pr"><span class="d"><b data-n="4" style="font-weight:400">0</b></span><p class="mono">Live projects deployed</p></div></section>
 
-<span class="syn-dec">@app.post</span>(<span class="syn-str">"/ingest"</span>)
-<span class="syn-kw">async def</span> <span class="syn-fn">ingest</span>(<span class="syn-var">file</span>: <span class="syn-cls">UploadFile</span>):
-    <span class="syn-cm"># OCR → chunk → embed → store</span>
-    <span class="syn-var">chunks</span> <span class="syn-op">=</span> <span class="syn-kw">await</span> <span class="syn-fn">embed_document</span>(<span class="syn-var">file</span>)
-    <span class="syn-kw">return</span> {<span class="syn-str">"indexed"</span>: <span class="syn-fn">len</span>(<span class="syn-var">chunks</span>)}
+<section id="code" class="wrap"><p class="mono" style="margin-bottom:3vh">( 05 ) Model → deployment. No hand-offs.</p><h2 class="d">Written. <span class="sf">Served.</span> Shipped.</h2>
+<div class="cb"><div class="h"><i></i><i></i><i></i></div><pre id="pre"></pre></div></section>
 
-<span class="syn-dec">@app.get</span>(<span class="syn-str">"/ask"</span>)
-<span class="syn-kw">async def</span> <span class="syn-fn">ask</span>(<span class="syn-var">q</span>: <span class="syn-cls">str</span>):
-    <span class="syn-kw">return</span> <span class="syn-kw">await</span> <span class="syn-fn">query_rag</span>(<span class="syn-var">q</span>)</code>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="stack"><p class="mono wrap" style="margin-bottom:4vh">( 06 ) The tools, not the buzzwords</p>
+<div class="rw d" data-d="-1"><span>Python</span><em>✦</em><span>PyTorch</span><em>✦</em><span>TensorFlow</span><em>✦</em><span>Keras</span><em>✦</em><span>Pandas</span><em>✦</em><span>C++</span></div>
+<div class="rw d" data-d="1"><span>React</span><em>✦</em><span>Next.js</span><em>✦</em><span>TypeScript</span><em>✦</em><span>Node.js</span><em>✦</em><span>Django</span><em>✦</em><span>Tailwind</span></div>
+<div class="rw d" data-d="-1"><span>SQL</span><em>✦</em><span>Firebase</span><em>✦</em><span>Supabase</span><em>✦</em><span>Linux</span><em>✦</em><span>Git</span><em>✦</em><span>MERN</span></div></section>
 
-  <!-- ─── Section 3 — Skills ──────────────── -->
-  <section class="scroll-section" id="skills">
-    <div class="scroll-text reveal">
-      <p class="small-label">Skills</p>
-      <h2>The tools, not the buzzwords.<br>Things used in real projects.</h2>
-    </div>
-    <div class="scroll-visual reveal">
-      <div class="skill-pills">
-        <span class="skill-pill">Python</span>
-        <span class="skill-pill">C++</span>
-        <span class="skill-pill">JavaScript</span>
-        <span class="skill-pill">TypeScript</span>
-        <span class="skill-pill">TensorFlow</span>
-        <span class="skill-pill">Keras</span>
-        <span class="skill-pill">PyTorch</span>
-        <span class="skill-pill">Pandas</span>
-        <span class="skill-pill">React</span>
-        <span class="skill-pill">Next.js</span>
-        <span class="skill-pill">Node.js</span>
-        <span class="skill-pill">Django</span>
-        <span class="skill-pill">MERN</span>
-        <span class="skill-pill">Firebase</span>
-        <span class="skill-pill">Tailwind</span>
-        <span class="skill-pill">SQL</span>
-        <span class="skill-pill">Git</span>
-        <span class="skill-pill">Linux</span>
-      </div>
-    </div>
-  </section>
+<section id="contact" class="wrap"><div><p class="mono">( 07 ) Contact</p><h2 class="d" style="margin-top:3vh">Let’s build <span class="sf">something</span> worth shipping.</h2>
+<a class="em" href="mailto:priyanshu2506yadav@gmail.com">priyanshu2506yadav@gmail.com</a></div>
+<div><a class="bt" href="https://linkedin.com/in/priyanshu-yadav-a82416322" target="_blank" rel="noopener">LinkedIn ↗</a><a class="bt" href="https://github.com/itspriyanshuyadav" target="_blank" rel="noopener">GitHub ↗</a><a class="bt" href="Priyanshu_Yadav_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+<p class="mono" style="margin-top:3vh;color:inherit">Bennett University, Delhi — B.Tech CSE (AI) · CGPA 8 · Graduating May 2028</p></div></section>
 
-  <!-- ─── Education ───────────────────────── -->
-  <div class="education reveal" id="education">
-    Bennett University, Delhi — B.Tech CSE(Specialization: Artificial Intelligence) · CGPA 8 · Graduating May 2028
-  </div>
-
-  <!-- ─── Footer ──────────────────────────── -->
-  <footer class="footer" id="footer">
-    <a href="mailto:priyanshu2506yadav@gmail.com">priyanshu2506yadav@gmail.com</a>
-    <a href="https://linkedin.com/in/priyanshu-yadav-a82416322" target="_blank" rel="noopener">LinkedIn ↗</a>
-    <a href="https://github.com/itspriyanshuyadav" target="_blank" rel="noopener">GitHub ↗</a>
-  </footer>
-
-  <script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,ok=window.gsap&&window.ScrollTrigger;
+function done(){var l=$('#ld');if(l)l.style.display='none'}
+/* split text */
+$$('[data-sp]').forEach(function(w){var el=w.firstElementChild||w,t=el.textContent;el.textContent='';t.split('').forEach(function(c){var s=document.createElement('span');s.className='c';s.textContent=c;el.appendChild(s)})});
+var sm=$('#sm'),wd=sm.textContent.split(' ');sm.innerHTML=wd.map(function(w){return '<span>'+w+'</span>'}).join(' ');
+var tk=$('#tk');tk.innerHTML+=tk.innerHTML+tk.innerHTML;
+$$('.rw').forEach(function(r){r.innerHTML+='<em>✦</em>'+r.innerHTML});
+if(!ok||rm){done();$('#pre').textContent=code();return}
+gsap.registerPlugin(ScrollTrigger);
+/* smooth scroll */
+if(window.Lenis){var ls=new Lenis({lerp:.085});ls.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){ls.raf(t*1000)});gsap.ticker.lagSmoothing(0);
+$$('nav a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();ls.scrollTo(a.getAttribute('href'))})})}
+/* cursor */
+var cur=$('#cur'),cx=(gsap.set(cur,{scale:.25}),gsap.quickTo(cur,'x',{duration:.3})),cy=gsap.quickTo(cur,'y',{duration:.3});
+addEventListener('pointermove',function(e){cx(e.clientX);cy(e.clientY)});
+$$('a').forEach(function(a){a.addEventListener('pointerenter',function(){gsap.to(cur,{scale:1.6,duration:.25})});a.addEventListener('pointerleave',function(){gsap.to(cur,{scale:.25,duration:.25})})});
+/* loader + intro */
+var o={v:0},cn=$('#cn');
+gsap.to(o,{v:100,duration:1.4,ease:'power2.inOut',onUpdate:function(){cn.textContent=Math.round(o.v)},onComplete:function(){
+gsap.to('#ld',{yPercent:-100,duration:.9,ease:'expo.inOut',onComplete:done});
+gsap.from('.nm .c',{yPercent:115,rotate:6,stagger:.04,duration:1.2,ease:'expo.out',delay:.5});
+gsap.from('.meta,#hero .mono',{opacity:0,y:30,duration:1,delay:1.1,stagger:.15})}});
+/* hero scroll */
+gsap.to('.nm',{yPercent:-25,scale:1.06,opacity:.1,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+/* marquee + skew */
+gsap.to('#tk',{xPercent:-33,ease:'none',scrollTrigger:{trigger:'.tick',start:'top bottom',end:'bottom top',scrub:.6}});
+var sk=gsap.quickTo('.tick','skewX',{duration:.4});
+ScrollTrigger.create({onUpdate:function(s){sk(gsap.utils.clamp(-12,12,s.getVelocity()/-250))}});
+/* scrub text */
+gsap.fromTo('#sm span',{opacity:.12},{opacity:1,stagger:.12,ease:'none',scrollTrigger:{trigger:'#sm',start:'top 82%',end:'bottom 45%',scrub:true}});
+/* horizontal projects */
+var mm=gsap.matchMedia();
+mm.add('(min-width:900px)',function(){var t=$('#trk');
+gsap.to(t,{x:function(){return -(t.scrollWidth-innerWidth)},ease:'none',scrollTrigger:{trigger:'#pin',pin:true,scrub:.8,end:function(){return '+='+(t.scrollWidth-innerWidth)},invalidateOnRefresh:true,onUpdate:function(s){gsap.set('#pg',{scaleX:s.progress})}}});
+gsap.utils.toArray('.cd .no').forEach(function(n){gsap.to(n,{xPercent:-30,ease:'none',scrollTrigger:{trigger:n.parentNode,containerAnimation:gsap.getTweensOf(t)[0],start:'left right',end:'right left',scrub:true}})})});
+mm.add('(max-width:899px)',function(){gsap.utils.toArray('.cd,.intro').forEach(function(c){gsap.from(c,{y:80,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:c,start:'top 88%'}})})});
+/* proof counters + slide */
+gsap.utils.toArray('.pr').forEach(function(r,i){var n=r.querySelector('[data-n]'),v=+n.dataset.n,s=n.dataset.s||'',o={x:0};
+gsap.from(r.querySelector('.d'),{xPercent:i%2?30:-30,ease:'none',scrollTrigger:{trigger:r,start:'top bottom',end:'center 55%',scrub:true}});
+ScrollTrigger.create({trigger:r,start:'top 75%',once:true,onEnter:function(){gsap.to(o,{x:v,duration:1.6,ease:'expo.out',onUpdate:function(){n.textContent=Math.round(o.x)+(o.x>=v?s:'')}})}})});
+/* typed code scrub */
+var src=code(),pre=$('#pre');
+ScrollTrigger.create({trigger:'.cb',start:'top 85%',end:'bottom 45%',scrub:true,onUpdate:function(s){var n=Math.floor(src.length*s.progress);pre.textContent=src.slice(0,n)+(s.progress<1?'▍':'')}});
+gsap.from('#code h2 .sf',{yPercent:80,opacity:0,duration:1,scrollTrigger:{trigger:'#code h2',start:'top 80%'}});
+/* stack rows */
+$$('.rw').forEach(function(r){var d=+r.dataset.d;gsap.fromTo(r,{x:d<0?0:-r.scrollWidth/2},{x:d<0?-r.scrollWidth/2:0,ease:'none',scrollTrigger:{trigger:'#stack',start:'top bottom',end:'bottom top',scrub:.6}})});
+/* contact invert */
+ScrollTrigger.create({trigger:'#contact',start:'top 55%',onToggle:function(s){document.body.classList.toggle('inv',s.isActive)}});
+gsap.from('#contact h2',{y:100,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'#contact',start:'top 55%'}});
+/* magnetic buttons */
+$$('.bt,.em').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.25,y:(e.clientY-r.top-r.height/2)*.25,duration:.4})});b.addEventListener('pointerleave',function(){gsap.to(b,{x:0,y:0,duration:.7,ease:'elastic.out(1,.4)'})})});
+/* three.js liquid orb */
+if(window.THREE){
+var cv=$('#gl'),R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true}),S=new THREE.Scene(),C=new THREE.PerspectiveCamera(50,1,.1,100);C.position.z=7;
+function sz(){R.setSize(innerWidth,innerHeight);R.setPixelRatio(Math.min(devicePixelRatio,2));C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()}sz();addEventListener('resize',sz);
+var cl=new THREE.Color(getComputedStyle(document.documentElement).getPropertyValue('--a').trim()||'#c6ff3d');
+var g=new THREE.IcosahedronGeometry(2.2,3),base=g.attributes.position.array.slice(),m=new THREE.Mesh(g,new THREE.MeshBasicMaterial({color:cl,wireframe:true,transparent:true,opacity:.55}));S.add(m);
+var pa=new Float32Array(2400);for(var i=0;i<pa.length;i+=3){var u=Math.random()*6.28,w=Math.acos(2*Math.random()-1),rr=3.4+Math.random()*3;pa[i]=rr*Math.sin(w)*Math.cos(u);pa[i+1]=rr*Math.sin(w)*Math.sin(u);pa[i+2]=rr*Math.cos(w)}
+var pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pa,3));var pts=new THREE.Points(pg,new THREE.PointsMaterial({color:cl,size:.03}));S.add(pts);
+var mx=0,my=0,sp=0,pr=0;addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+ScrollTrigger.create({onUpdate:function(s){pr=s.progress;sp=Math.min(Math.abs(s.getVelocity())/2500,1.5)}});
+gsap.ticker.add(function(t){var p=g.attributes.position.array,k=1+sp*1.6;
+for(var i=0;i<p.length;i+=3){var x=base[i],y=base[i+1],z=base[i+2],d=1+.16*k*Math.sin(x*1.6+t*1.2)*Math.cos(y*1.6+t)*Math.sin(z*1.4+t*.8);p[i]=x*d;p[i+1]=y*d;p[i+2]=z*d}
+g.attributes.position.needsUpdate=true;
+m.rotation.y=t*.15+pr*14+mx;m.rotation.x=pr*6+my;pts.rotation.y=-t*.03-pr*3;
+var sc=1+pr*2;m.scale.setScalar(Math.max(.4,1.15-pr*.9));m.position.x=Math.sin(pr*9)*2.4;C.position.z=7-pr*1.5;sp*=.93;R.render(S,C)})}
+})();
+function code(){return ['from fastapi import FastAPI, UploadFile','from pipeline import embed_document, query_rag','','app = FastAPI()','','@app.post("/ingest")','async def ingest(file: UploadFile):','    # OCR → chunk → embed → store','    chunks = await embed_document(file)','    return {"indexed": len(chunks)}','','@app.get("/ask")','async def ask(q: str):','    return await query_rag(q)'].join('\n')}
+</script>
+<script>
+(function(){
+var cv=document.getElementById('dm'),sec=document.getElementById('dms');if(!cv)return;
+var cx=cv.getContext('2d'),oc=document.createElement('canvas'),ox=oc.getContext('2d',{willReadFrequently:true});
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,vis=false,run=false,CS=13,cols,rows,W,H,dpr,ox0,oy0,mx=-999,my=-999,acc,fg;
+function col(){var s=getComputedStyle(document.documentElement);acc=s.getPropertyValue('--a').trim()||'#c6ff3d';fg=s.getPropertyValue('--fg').trim()||'#fff'}
+col();matchMedia('(prefers-color-scheme:light)').addEventListener('change',col);
+var LY=[4,6,6,3],N=[],E=[],P=[],inf=0,ep=0,tick=0,last=0,ro=0;
+function build(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cols=Math.floor(W/CS);rows=Math.floor(H/CS);ox0=(W-cols*CS)/2;oy0=(H-rows*CS)/2;oc.width=cols;oc.height=rows;N=[];E=[];P=[];
+LY.forEach(function(n,i){var l=[];for(var k=0;k<n;k++)l.push({x:cols*(.1+.8*i/(LY.length-1)),y:rows*(.14+.72*(k+.5)/n),a:0,c:0,i:i});N.push(l)});
+for(var i=0;i<N.length-1;i++)N[i].forEach(function(a){N[i+1].forEach(function(b){E.push({a:a,b:b})})})}
+function fire(n){E.forEach(function(e){if(e.a===n&&Math.random()<.6)P.push({e:e,t:0,s:.011+Math.random()*.01})})}
+function input(){N[0].forEach(function(n){n.a=1;fire(n)})}
+function step(dt){var f=dt*60,sp=1+ep*.9;tick+=dt;if(tick>1.1){tick=0;input()}
+N.forEach(function(l){l.forEach(function(n){n.a*=Math.pow(.93,f);n.c-=dt})});
+for(var i=P.length-1;i>=0;i--){var p=P[i];p.t+=p.s*f*sp;if(p.t>=1){var b=p.e.b;b.a=1;if(b.i===LY.length-1){inf++}else if(b.c<=0){b.c=.3;fire(b)}P.splice(i,1)}}}
+function draw(){ox.globalCompositeOperation='source-over';ox.fillStyle='#000';ox.fillRect(0,0,cols,rows);ox.globalCompositeOperation='lighter';
+ox.strokeStyle='rgba(255,255,255,.2)';ox.lineWidth=.9;ox.beginPath();E.forEach(function(e){ox.moveTo(e.a.x,e.a.y);ox.lineTo(e.b.x,e.b.y)});ox.stroke();
+N.forEach(function(l){l.forEach(function(n){ox.fillStyle='rgba(255,255,255,'+(.45+.55*n.a)+')';ox.beginPath();ox.arc(n.x,n.y,1.3+1.2*n.a,0,6.3);ox.fill()})});
+ox.fillStyle='#fff';P.forEach(function(p){ox.beginPath();ox.arc(p.e.a.x+(p.e.b.x-p.e.a.x)*p.t,p.e.a.y+(p.e.b.y-p.e.a.y)*p.t,1.1,0,6.3);ox.fill()});
+var d=ox.getImageData(0,0,cols,rows).data;cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);
+for(var y=0;y<rows;y++)for(var x=0;x<cols;x++){var px=ox0+x*CS+CS/2,py=oy0+y*CS+CS/2,m=d[(y*cols+x)*4]/255,dx=px-mx,dy=py-my,dd=Math.sqrt(dx*dx+dy*dy);if(dd<120)m=Math.min(1,m+Math.pow(1-dd/120,2)*.7);
+if(m<.05){cx.globalAlpha=.16;cx.fillStyle=fg;cx.fillRect(px-.8,py-.8,1.6,1.6)}else{cx.globalAlpha=.25+.75*m;cx.fillStyle=acc;cx.beginPath();cx.arc(px,py,CS*(.1+.37*m),0,6.3);cx.fill()}}
+cx.globalAlpha=1}
+function ui(){var s=Math.floor(ep*480),ls=1.2*Math.exp(-3.6*ep)+.021,ac=62+36.4*(1-Math.exp(-4*ep));
+document.getElementById('d1').textContent=('0000'+s).slice(-4);document.getElementById('d2').textContent=ls.toFixed(3);document.getElementById('d3').textContent=ac.toFixed(1)+'%';document.getElementById('d4').textContent=('0000'+inf).slice(-4)}
+function loop(t){if(!vis){run=false;return}var dt=Math.min((t-last)/1000||.016,.05);last=t;
+var r=sec.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight+r.height)));ep+=(p-ep)*.08;
+step(dt);draw();if(t-ro>110){ro=t;ui()}requestAnimationFrame(loop)}
+function go(){if(!run&&vis){run=true;last=performance.now();requestAnimationFrame(loop)}}
+build();
+if(rm){input();for(var i=0;i<140;i++)step(.016);draw();ui()}else{
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;go()},{threshold:0}).observe(sec);
+cv.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+cv.addEventListener('pointerleave',function(){mx=my=-999});
+cv.addEventListener('click',input)}
+var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){build();if(rm){input();for(var i=0;i<140;i++)step(.016);draw()}},150)})
+})();
+</script>
 </body>
-
 </html>
